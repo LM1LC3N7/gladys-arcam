@@ -1,6 +1,6 @@
 {
   "name": "gladys-arcam",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": true,
   "description": "Gladys Assistant external integration for Arcam AV receivers, processors and amplifiers (power, volume, mute, source, audio mode), over their local IP control. Unofficial, not affiliated with Arcam.",
   "type": "module",
