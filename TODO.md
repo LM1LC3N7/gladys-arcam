@@ -57,6 +57,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no logo or brand clause in https://www.arcam.co.uk/terms.htm; logo is the inline SVG of the site header https://www.arcam.co.uk/ (white, dark card); owner per the site footer
 - Forum: no dedicated topic, no post from this module's work; one recap per
   wave in /t/10385, posted by the main session.
 - Reuse: elupus/arcam_fmj `arcam-fmj` 3.0.1.post1 (MIT, PyPI release of

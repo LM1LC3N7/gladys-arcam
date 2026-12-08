@@ -125,3 +125,5 @@ local.
   balance ni de luminosité de l'afficheur.
 - Sur l'ST60, l'entrée « Réseau / USB » n'est pas affichée comme source.
 - Jamais testé avec un vrai appareil : les réponses réelles peuvent différer.
+
+Arcam et son logo sont des marques de Harman International Industries Ltd. Cette intégration est non officielle, sans lien avec Harman International Industries Ltd ni approuvée par Harman International Industries Ltd.

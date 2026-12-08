@@ -48,3 +48,5 @@ and the volume on the 0..99 scale of the device are reused as facts.
 The structure of the app, the `/data` store, the volume cap and the handler
 wiring follow integrations of the same author, under the Apache License 2.0
 of this repository.
+
+Arcam and its logo are trademarks of Harman International Industries Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Harman International Industries Ltd.

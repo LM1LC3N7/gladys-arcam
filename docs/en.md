@@ -121,3 +121,5 @@ revision, list options). Nothing leaves your local network.
   brightness yet.
 - On the ST60, the "Network / USB" input is not shown as a source.
 - Never tested with a real device: the real answers may differ.
+
+Arcam and its logo are trademarks of Harman International Industries Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Harman International Industries Ltd.

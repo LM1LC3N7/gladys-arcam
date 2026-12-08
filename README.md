@@ -83,9 +83,6 @@ The end-to-end tests run the real handlers against the SDK's fake Gladys.
   and [LM1LC3N7/gladys-denon-avr](https://github.com/LM1LC3N7/gladys-denon-avr)
   (same author, Apache-2.0).
 
-Arcam is a trademark of its owner, used here only to name the compatible
-products.
-
 ## Releasing
 
 **Actions → Release → Run workflow** (patch / minor / major): bumps the
@@ -97,3 +94,5 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 Apache-2.0, see [LICENSE](LICENSE). Third-party notices (arcam-fmj, MIT):
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Arcam and its logo are trademarks of Harman International Industries Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Harman International Industries Ltd.
